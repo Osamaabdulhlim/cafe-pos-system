@@ -1,0 +1,6 @@
+{
+  "name": "كاشير الكافية — Cafe POS",
+  "description": "نظام نقاط بيع عربي احترافي وسريع للمقاهي المختصة مع شاشة الباريستا، إدارة الورديات، الطباعة الحرارية 80mm/58mm، والتقارير.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
